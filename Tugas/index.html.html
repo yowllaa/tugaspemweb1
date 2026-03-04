@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PEMWEB TUGAS 1</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6f9;
+overflow:hidden;
+}
+
+/* HEADER */
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* NAVBAR */
+
+nav{
+background:#111;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+}
+
+nav ul li{
+margin:0 20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:15px;
+display:block;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+background:#555;
+border-radius:5px;
+}
+
+/* MAIN */
+
+main{
+height:calc(100vh - 120px);
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* SECTION */
+
+section{
+display:none;
+width:90%;
+max-width:1200px;
+}
+
+/* HOME DEFAULT */
+
+body:not(:has(:target)) #home{
+display:flex;
+}
+
+/* TARGET SECTION */
+
+section:target{
+display:flex;
+}
+
+/* HOME */
+
+.home-container{
+align-items:center;
+justify-content:space-between;
+gap:70px;
+background:linear-gradient(120deg,#ffffff,#eef2f7);
+padding:60px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.home-text{
+max-width:500px;
+}
+
+.home-text h3{
+font-size:22px;
+color:#555;
+margin-bottom:10px;
+}
+
+.home-text h1{
+font-size:42px;
+color:black;
+margin-bottom:15px;
+}
+
+.home-text p{
+line-height:1.6;
+}
+
+/* FOTO */
+
+.home-image img{
+width:260px;
+border-radius:50%;
+box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* CARD */
+
+.section{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+flex-direction:column;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th{
+background:#2c3e50;
+color:white;
+}
+
+table th, table td{
+padding:12px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+table tr:nth-child(even){
+background:#f2f2f2;
+}
+
+/* CERTIFICATION */
+
+#certification{
+flex-direction:column;
+align-items:center;
+}
+
+.cert-container{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.cert-container img{
+width:320px;
+height:auto;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.cert-container img:hover{
+transform:scale(1.05);
+}
+
+/* FORM */
+
+input[type="text"],
+input[type="email"]{
+width:100%;
+padding:8px;
+margin:8px 0 15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+input[type="submit"]{
+background:#2c3e50;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>WELCOME</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#achievment">Experiences</a></li>
+<li><a href="#certification">Certification</a></li>
+<li><a href="#contactme">Contact Me</a></li>
+</ul>
+</nav>
+
+<main>
+
+<!-- HOME -->
+
+<section id="home" class="home-container">
+
+<div class="home-text">
+
+<h3>Hello There!, I'm</h3>
+<h1>BAIQ ERWINA YOLANDA</h1>
+
+<p>
+Welcome to my digital space. This portfolio showcases <mark>my journey</mark> and
+<mark>professional growth</mark> as an <strong>Informatics Engineering student</strong>.
+Explore my work to see how I bring creative concepts to life through technology and innovation.
+</p>
+
+</div>
+
+<div class="home-image">
+<img src="img1.jpeg" alt="profile">
+</div>
+
+</section>
+
+<!-- ACHIEVEMENT -->
+
+<section id="achievment" class="section">
+
+<h3>Achievement</h3>
+
+<table>
+<tr>
+<th>No</th>
+<th>Achievement</th>
+<th>Penyelenggara</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Juara 2 MTQMN desain aplikasi Al-Qur'an</td>
+<td>UNRAM</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Juara 2 Essay Ilmiah Energy Day Festival</td>
+<td>SRE UNRAM</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Bronze Medal Pekan Ilmiah Nusantara</td>
+<td>Nusantara Muda</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- CERTIFICATION -->
+
+<section id="certification">
+
+<h3>Certification</h3>
+
+<div class="cert-container">
+
+<img src="img2.jpeg">
+<img src="img3.jpeg">
+<img src="img4.jpeg">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contactme" class="section">
+
+<h3>Contact Me</h3>
+
+<form>
+
+<label>Name</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<p>Gender</p>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br><br>
+<label>Pesan</label>
+<input type="text">
+
+<input type="submit" value="Kirim">
+
+</form>
+
+</section>
+
+</main>
+
+</body>
+</html>
